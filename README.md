@@ -1,1 +1,1 @@
-# Journal-03
+# story-studio for writing and reading stories
